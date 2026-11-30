@@ -96,7 +96,7 @@ function initLoginPage() {
 
     errorEl.classList.add('hidden');
     localStorage.setItem(STORAGE_KEYS.ACTIVE_USER, JSON.stringify({ username, level }));
-    window.location.href = 'game.html';
+    window.location.href = 'HTML/game.html';
   });
 }
 
@@ -104,7 +104,7 @@ function initLoginPage() {
 function initGamePage() {
   const activeUser = getActiveUser();
   if (!activeUser) {
-    window.location.replace('index.html');
+    window.location.replace('../index.html');
     return;
   }
 

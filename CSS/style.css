@@ -131,7 +131,7 @@ h3,
 .btn-sm {
   padding: 7px 14px;
   font-size: 0.875rem;
-  border-radius: 12px;
+  border-radius: 4px;
 }
 
 .btn-primary {
@@ -355,6 +355,8 @@ h3,
 .hud-card {
   width: 100%;
   padding: 14px 20px;
+  border-radius: 4px;
+  box-shadow: none;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -383,8 +385,9 @@ h3,
 
 .hud-app-name {
   font-family: var(--font-display);
-  font-size: 1.05rem;
+  font-size: 1.65rem;
   font-weight: 700;
+  line-height: 1.1;
   color: var(--primary);
 }
 
@@ -396,7 +399,7 @@ h3,
 .level-badge {
   display: inline-flex;
   padding: 3px 11px;
-  border-radius: 999px;
+  border-radius: 4px;
   font-size: 0.8rem;
   font-weight: 600;
 }
@@ -426,7 +429,7 @@ h3,
 .stat-box {
   background: var(--surface-soft);
   border: 1.5px solid var(--border-warm);
-  border-radius: 14px;
+  border-radius: 4px;
   padding: 7px 14px;
   min-width: 88px;
   display: flex;
@@ -492,13 +495,14 @@ h3,
 .board-card {
   width: 100%;
   padding: 18px 20px 24px;
+  border-radius: 4px;
   background-color: #8B5A2B;
   background-image: url('../Assets/wood.png');
   background-repeat: repeat;
   background-size: 96px 96px;
   image-rendering: pixelated;
   border-color: #D99B66;
-  box-shadow: inset 0 0 0 2px rgba(92, 51, 23, 0.35), var(--shadow-soft);
+  box-shadow: none;
 }
 
 .board-topbar {
@@ -521,8 +525,8 @@ h3,
   font-size: 0.84rem;
   font-weight: 600;
   padding: 5px 12px;
-  border-radius: 999px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.16);
+  border-radius: 4px;
+  box-shadow: none;
 }
 
 .tip-fresh {
@@ -553,7 +557,7 @@ h3,
 .plate-slot {
   position: relative;
   height: 184px;
-  border-radius: 16px;
+  border-radius: 4px;
   background: rgba(38, 20, 8, 0.18);
   border: 2px solid rgba(254, 215, 170, 0.52);
   display: flex;
