@@ -1,0 +1,20 @@
+@font-face {
+    font-family: "FontMinecraft";
+    src: url('../FontStyle/PixelifySans-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: "FontMinecraftBold";
+    src: url('../FontStyle/PixelifySans-Bold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: "FontMinecraftMedium";
+    src: url('../FontStyle/PixelifySans-Medium.ttf') format('truetype');
+}
+
+:root {
+    --FontMinecraft: 'FontMinecraft', sans-serif;
+    --FontMinecraftBold: 'FontMinecraftBold', sans-serif;
+    --FontMinecraftMedium: 'FontMinecraftMedium', sans-serif;
+}
